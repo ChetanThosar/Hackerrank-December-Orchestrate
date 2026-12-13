@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "hackerrank-orchestrate-mcp": {
+        "type": "remote",
+        "url": "https://www.hackerrank.com/community/orchestrate/mcp"
+      }
+    }
+  }
+}
